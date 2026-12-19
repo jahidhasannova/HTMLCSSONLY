@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ParkFlow Bangladesh administration portal">
+  <title>Dynamic pricing · ParkFlow Admin</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/pricing.css">
+</head>
+<body>
+<div class="admin-shell">
+  <input class="nav-toggle-input" type="checkbox" id="nav-toggle" name="nav_toggle" aria-label="Toggle navigation">
+  <!-- Sidebar -->
+  <aside class="sidebar" aria-label="Admin navigation">
+    <a class="sidebar__brand" href="overview.html" aria-label="ParkFlow Admin home"><span class="sidebar__brand-mark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11"/><path d="M4 11h16l1 2v5H3v-5l1-2Z"/><path d="M6 18v2m12-2v2M6 14h.01M18 14h.01"/></svg></span><span>Park<span class="sidebar__brand-flow">Flow</span></span></a>
+    <div class="sidebar__workspace">
+      <span class="avatar-initials">SA</span>
+      <span class="sidebar__workspace-copy"><span class="sidebar__workspace-label">Admin workspace</span><span class="sidebar__workspace-name">System Admin</span></span>
+      <span class="sidebar__workspace-chevron"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></span>
+    </div>
+    <hr class="sidebar__divider">
+    <nav class="sidebar__nav" aria-label="Main menu"><a class="sidebar__link" href="overview.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="5" rx="1.5"/><rect x="13.5" y="12.5" width="7" height="8" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Overview</span></a><a class="sidebar__link" href="managers.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Parking Managers</span></a><a class="sidebar__link" href="approvals.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg><span>Driver Approvals</span></a><a class="sidebar__link" href="locations.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Parking Locations</span></a><a class="sidebar__link" href="spaces.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 17V7h3a3 3 0 1 1 0 6h-3"/></svg><span>Parking Spaces</span></a><a class="sidebar__link active sidebar__link--active" href="pricing.html" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7m0-4V3m8 18v-9m0-4V3m8 18v-5m0-4V3"/><path d="M2 14h4m4-6h4m4 8h4"/></svg><span>Dynamic Pricing</span></a><a class="sidebar__link" href="violations.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg><span>Violation Categories</span></a><a class="sidebar__link" href="reports.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 3 6-7"/></svg><span>System Reports</span></a></nav>
+    <div class="sidebar__bottom">
+      <div class="sidebar__help"><span class="sidebar__help-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.2 1.8c-1 .9-1.8 1.2-1.8 2.7"/><path d="M12 17h.01"/></svg></span><span><span class="sidebar__help-title">Need help?</span><span class="sidebar__help-note">Our support team is online</span></span></div>
+      <a class="sidebar__logout" href="../login.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span>Log out</span></a>
+    </div>
+  </aside>
+  <label class="drawer-backdrop" for="nav-toggle" aria-label="Close navigation menu"></label>
+  <div class="page-frame">
+    <!-- Topbar -->
+    <header class="topbar">
+      <label class="nav-toggle-label" for="nav-toggle" aria-label="Open navigation menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></label>
+      <div class="topbar__heading"><span class="topbar__heading-label">Admin Portal</span><span class="topbar__heading-title">Dynamic pricing</span></div>
+      <div class="topbar__right">
+        <label class="topbar__search"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><span class="sr-only">Search anything</span><input type="search" name="global_search" placeholder="Search anything..."></label>
+        <button class="icon-button" type="button" data-action="open-notifications" aria-label="Notifications"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><span class="topbar__notification-dot"></span></button>
+        <span class="avatar-initials topbar__avatar" aria-label="System Admin">SA</span>
+      </div>
+    </header>
+    <!-- Main content -->
+    <main class="content">
+      <div class="page-heading"><div class="page-heading__copy"><h1>Dynamic pricing</h1><p>Adjust hourly rates based on time, demand, and parking location.</p></div><div class="page-heading__actions"><button class="btn btn--primary" type="button" data-action="save-pricing"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Save pricing</button></div></div>
+      <div class="page-stack"><section class="pricing-grid">
+  <article class="card"><div class="card__header"><div><h2 class="card__title">Parking locations</h2><p class="card__subtitle">Select a location to configure</p></div></div><div class="card__body"><div class="location-list"><button class="location-option location-option--selected" type="button" data-action="select-pricing-location" aria-pressed="true"><span class="location-option__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/><path d="M2 21h20M8 7h1m4 0h1M8 11h1m4 0h1M8 15h1m4 0h1"/><path d="M16 9h3a1 1 0 0 1 1 1v11"/></svg></span><span class="location-option__copy"><span class="location-option__name">Bashundhara City Parking</span><span class="location-option__rate">Base rate · ৳80/hr</span></span><span class="location-option__chevron"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span></button><button class="location-option" type="button" data-action="select-pricing-location" aria-pressed="false"><span class="location-option__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/><path d="M2 21h20M8 7h1m4 0h1M8 11h1m4 0h1M8 15h1m4 0h1"/><path d="M16 9h3a1 1 0 0 1 1 1v11"/></svg></span><span class="location-option__copy"><span class="location-option__name">Jamuna Future Park</span><span class="location-option__rate">Base rate · ৳100/hr</span></span><span class="location-option__chevron"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span></button><button class="location-option" type="button" data-action="select-pricing-location" aria-pressed="false"><span class="location-option__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/><path d="M2 21h20M8 7h1m4 0h1M8 11h1m4 0h1M8 15h1m4 0h1"/><path d="M16 9h3a1 1 0 0 1 1 1v11"/></svg></span><span class="location-option__copy"><span class="location-option__name">Gulshan Avenue Parking</span><span class="location-option__rate">Base rate · ৳120/hr</span></span><span class="location-option__chevron"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span></button></div></div></article>
+  <article class="card"><div class="card__header"><div><h2 class="card__title">Bashundhara City Parking</h2><p class="card__subtitle">Rate configuration</p></div><span class="badge badge--green" data-status="active">Active</span></div><div class="card__body">
+    <form class="pricing-form" id="pricing-form">
+      <div class="pricing-row"><div><label class="pricing-row__title" for="base-rate">Base hourly rate</label><span class="pricing-row__description">Standard price outside adjusted periods</span></div><div class="input-with-prefix"><span class="input-with-prefix__symbol">৳</span><input id="base-rate" type="number" min="0" name="base_rate" value="80"><span class="input-with-prefix__suffix">/hr</span></div></div>
+      <div class="pricing-row"><div><label class="pricing-row__title" for="peak-multiplier">Peak-hour multiplier</label><span class="pricing-row__description">Applied from 8–10 AM and 5–8 PM</span></div><div class="pricing-row__control"><input id="peak-multiplier" type="range" min="1" max="2.5" step="0.05" value="1.5" name="peak_multiplier"><span class="pricing-row__value">1.5×</span></div></div>
+      <div class="pricing-row"><div><label class="pricing-row__title" for="weekend-multiplier">Weekend multiplier</label><span class="pricing-row__description">Applied all day on Friday and Saturday</span></div><div class="pricing-row__control"><input id="weekend-multiplier" type="range" min="1" max="2" step="0.05" value="1.2" name="weekend_multiplier"><span class="pricing-row__value">1.20×</span></div></div>
+      <div class="pricing-row"><div><label class="pricing-row__title" for="occupancy-surge">Occupancy-based surge</label><span class="pricing-row__description">Increase price by 20% when occupancy exceeds 85%</span></div><label class="pricing-row__control pricing-row__switch switch"><span class="sr-only">Enable occupancy-based surge</span><input class="switch__input" id="occupancy-surge" type="checkbox" name="occupancy_surge" checked><span class="switch__track"></span></label></div>
+    </form>
+    <div class="pricing-summary" aria-label="Rate summary">
+      <div class="pricing-summary__item"><span class="pricing-summary__label">STANDARD</span><strong class="pricing-summary__value" id="price-standard">৳80/hr</strong></div>
+      <div class="pricing-summary__item"><span class="pricing-summary__label">PEAK HOURS</span><strong class="pricing-summary__value" id="price-peak">৳120/hr</strong></div>
+      <div class="pricing-summary__item"><span class="pricing-summary__label">WEEKEND</span><strong class="pricing-summary__value" id="price-weekend">৳96/hr</strong></div>
+      <div class="pricing-summary__item"><span class="pricing-summary__label">MAX. WITH SURGE</span><strong class="pricing-summary__value" id="price-max">৳144/hr</strong></div>
+    </div>
+  </div></article>
+</section></div>
+    </main>
+  </div>
+  <button class="help-float" type="button" data-action="open-help" aria-label="Get help">?</button>
+  
+</div>
+</body>
+</html>

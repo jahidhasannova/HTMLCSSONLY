@@ -1,0 +1,239 @@
+/* Split screen authentication forms */
+.auth-page {
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:42% 58%;
+  background:white
+}
+.auth-side {
+  min-height:100vh;
+  position:relative;
+  color:white;
+  padding:44px clamp(34px,5.6vw,92px);
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  overflow:hidden;
+  background:linear-gradient(160deg,rgba(8,29,47,.88),rgba(8,30,48,.98)),url("https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=1400&q=85") center/cover
+}
+.auth-side__brand {
+  display:flex;
+  align-items:center;
+  gap:15px;
+  color:#58d69a;
+  font-size:18px;
+  font-weight:850;
+  letter-spacing:.15em
+}
+.auth-side__mark {
+  width:58px;
+  height:58px;
+  border-radius:16px;
+  background:var(--green);
+  display:grid;
+  place-items:center;
+  color:#fff
+}
+.auth-side__mark svg {
+  width:30px;
+  height:30px
+}
+.auth-side__message {
+  max-width:470px
+}
+.auth-side__message .eyebrow {
+  color:#62d69f
+}
+.auth-side__message h2 {
+  font-weight:450;
+  font-size:clamp(44px,5vw,68px);
+  letter-spacing:-2.7px;
+  line-height:1.09;
+  margin:30px 0 20px
+}
+.auth-side__message p {
+  color:#b7c5d0;
+  font-size:18px;
+  line-height:1.65;
+  margin:0
+}
+.auth-side__copy {
+  color:#8294a4;
+  font-size:14px
+}
+.auth-main {
+  position:relative;
+  min-height:100vh;
+  padding:88px 7vw 50px;
+  display:flex;
+  align-items:center;
+  justify-content:center
+}
+.auth-back {
+  position:absolute;
+  top:32px;
+  right:6vw;
+  color:var(--muted);
+  font-weight:600
+}
+.auth-back:hover {
+  color:var(--green)
+}
+.auth-form-wrap {
+  width:min(100%,720px);
+  padding:24px 0
+}
+.auth-form-wrap h1 {
+  font-size:clamp(43px,5vw,60px);
+  font-weight:500;
+  letter-spacing:-2.5px;
+  line-height:1.08;
+  color:var(--text);
+  margin:0 0 10px
+}
+.auth-subtitle {
+  font-size:18px;
+  color:var(--muted);
+  margin:0 0 42px
+}
+.auth-form {
+  display:grid;
+  gap:19px
+}
+.auth-form .role-block {
+  display:grid;
+  gap:13px;
+  margin-bottom:3px
+}
+.role-block__label {
+  font-size:13px;
+  font-weight:850;
+  letter-spacing:.1em
+}
+.auth-form .field input {
+  height:58px;
+  border-radius:13px;
+  font-size:15px
+}
+.auth-form .password-control input {
+  padding-right:72px
+}
+.auth-options {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:-2px
+}
+.auth-options a,.auth-inline-link a {
+  color:var(--green);
+  font-weight:750
+}
+.auth-form .btn {
+  height:58px;
+  border-radius:12px;
+  font-size:16px
+}
+.auth-inline-link {
+  text-align:center;
+  color:var(--muted);
+  margin:0;
+  font-size:15px
+}
+.auth-note {
+  margin-top:22px
+}
+.auth-register .auth-form {
+  gap:15px
+}
+.auth-register .auth-subtitle {
+  margin-bottom:32px
+}
+.auth-register .field input {
+  height:54px
+}
+.auth-register .auth-note {
+  margin-top:19px
+}
+.forgot-icon {
+  width:58px;
+  height:58px;
+  border-radius:17px;
+  display:grid;
+  place-items:center;
+  background:var(--green-soft);
+  color:var(--green);
+  margin-bottom:20px
+}
+.forgot-icon svg {
+  width:29px;
+  height:29px
+}
+.sent-state {
+  display:none;
+  margin-top:18px;
+  padding:18px;
+  border-radius:14px;
+  background:var(--green-soft);
+  color:var(--green-dark)
+}
+.sent-state:target {
+  display:block
+}
+.auth-shell-header,.auth-shell-footer {
+  display:none
+}
+.auth-document>.site-header,.auth-document>.site-footer {
+  display:none
+}
+@media(max-width:900px) {
+  .auth-page {
+    grid-template-columns:1fr
+  }
+.auth-side {
+    display:none
+  }
+.auth-main {
+    min-height:100vh;
+    padding:90px 8vw 50px
+  }
+.auth-back {
+    right:8vw
+  }
+.auth-form-wrap {
+    width:min(100%,680px)
+  }
+}
+@media(max-width:600px) {
+  .auth-main {
+    padding:82px 20px 35px;
+    align-items:flex-start
+  }
+.auth-form-wrap {
+    padding:10px 0
+  }
+.auth-form-wrap h1 {
+    font-size:42px;
+    letter-spacing:-1.8px
+  }
+.auth-subtitle {
+    font-size:16px;
+    margin-bottom:30px
+  }
+.role-picker {
+    gap:7px
+  }
+.role-option label {
+    font-size:11px;
+    min-height:78px;
+    padding:6px
+  }
+.auth-form .field input {
+    height:52px
+  }
+.auth-options {
+    font-size:13px
+  }
+.auth-register .auth-form {
+    gap:14px
+  }
+}

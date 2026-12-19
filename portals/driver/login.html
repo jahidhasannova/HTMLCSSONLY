@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sign in to the ParkFlow Driver Portal">
+  <title>Sign in · ParkFlow Driver</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+<main class="login-page">
+  <section class="login-card" aria-labelledby="login-title">
+    <a class="login-card__brand" href="login.html"><span class="login-card__brand-mark"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 11 1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11"/><path d="M4 11h16l1 2v5H3v-5l1-2Z"/><path d="M6 18v2m12-2v2M6 14h.01M18 14h.01"/></svg></span><span>Park<span class="text-green">Flow</span></span></a>
+    <p class="eyebrow">DRIVER PORTAL</p>
+    <h1 id="login-title">Welcome back</h1>
+    <p class="login-card__intro">Sign in to manage your ParkFlow reservations.</p>
+    <form class="login-form" id="login-form" action="dashboard.html" method="get">
+      <label class="field"><span class="field__label">Email address</span><input class="field__control" type="email" name="email" placeholder="farhan.ahmed@email.com" autocomplete="username" required></label>
+      <label class="field"><span class="field__label">Password</span><input class="field__control" type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required></label>
+      <div class="login-form__options"><label><input type="checkbox" name="remember_me"><span>Remember me</span></label><a href="#forgot-password">Forgot password?</a></div>
+      <a class="btn btn--primary btn--block" href="dashboard.html" data-action="sign-in">Sign in <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+    </form>
+    <p class="login-card__note">Demo portal · Your account is ready to use</p>
+  </section>
+</main>
+</body>
+</html>

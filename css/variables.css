@@ -1,0 +1,23 @@
+/* Design tokens */
+:root  {
+  
+  --navy:#0b1f33;
+   --navy-2:#102a43;
+   --green:#19a966;
+   --green-dark:#108553;
+   --green-soft:#eaf8f1;
+  
+  --text:#14202e;
+   --muted:#687789;
+   --line:#e6ebf0;
+   --bg:#f5f7f9;
+   --red:#e24b4b;
+   --amber:#e7a52d;
+  
+  --blue:#3e79db;
+   --shadow:0 12px 34px rgba(16,37,58,.08);
+   --container:1240px;
+  
+  --radius-card:18px;
+  
+}

@@ -1,0 +1,110 @@
+/* Reset and shared page foundations */
+*,*::before,*::after {
+  box-sizing:border-box
+}
+html {
+  scroll-behavior:smooth
+}
+body {
+  margin:0;
+  background:#fff;
+  color:var(--text);
+  font:400 16px/1.5 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif
+}
+img {
+  display:block;
+  max-width:100%
+}
+a {
+  color:inherit;
+  text-decoration:none
+}
+button,input,select {
+  font:inherit
+}
+button,a,input,select {
+   -webkit-tap-highlight-color:transparent
+}
+button {
+  cursor:pointer
+}
+svg {
+  display:block;
+  width:24px;
+  height:24px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  flex:none
+}
+.icon-sprite {
+  position:absolute;
+  width:0;
+  height:0;
+  overflow:hidden
+}
+.container {
+  width:min(100% - 56px,var(--container));
+  margin-inline:auto
+}
+.section {
+  padding:88px 0
+}
+.section--soft {
+  background:var(--bg)
+}
+.eyebrow {
+  color:var(--green);
+  font-weight:800;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  font-size:13px
+}
+.section-heading {
+  text-align:center;
+  max-width:700px;
+  margin:0 auto 42px
+}
+.section-heading h2 {
+  margin:9px 0 8px;
+  color:var(--navy);
+  font-size:clamp(30px,4vw,42px);
+  line-height:1.12;
+  letter-spacing:-1.5px
+}
+.section-heading p {
+  margin:0;
+  color:var(--muted);
+  font-size:17px
+}
+.sr-only {
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  margin:-1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+  border:0
+}
+.icon {
+  width:24px;
+  height:24px
+}
+.text-link {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  color:var(--green);
+  font-weight:750
+}
+.text-link:hover {
+  color:var(--green-dark)
+}
+:focus-visible {
+  outline:3px solid rgba(25,169,102,.25);
+  outline-offset:3px
+}

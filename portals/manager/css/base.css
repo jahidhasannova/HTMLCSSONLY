@@ -1,0 +1,20 @@
+/* Reset, typography and shared utilities */
+*, *::before, *::after { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { margin: 0; color: var(--text); background: var(--bg); font: 400 14px/1.5 var(--font-sans); -webkit-font-smoothing: antialiased; }
+button, input, select, textarea { color: inherit; font: inherit; }
+button, select { cursor: pointer; }
+button { border: 0; }
+a { color: inherit; text-decoration: none; }
+img, svg { display: block; }
+svg { flex: 0 0 auto; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { color: var(--text); }
+::selection { color: var(--navy); background: #b9efd5; }
+:focus-visible { outline: 3px solid rgba(25, 169, 102, .18); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.muted { color: var(--muted); }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+.text-green { color: var(--green-dark); }
+.text-right { text-align: right; }
+.icon-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }

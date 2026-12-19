@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="450" y1="0" x2="450" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#476172"/>
+      <stop offset=".48" stop-color="#253D4D"/>
+      <stop offset="1" stop-color="#132A3B"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="450" y1="655" x2="450" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#455A68"/>
+      <stop offset="1" stop-color="#1A3040"/>
+    </linearGradient>
+    <linearGradient id="car" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#98B0BB"/>
+      <stop offset="1" stop-color="#526C7A"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h900v766H0z"/>
+  <path fill="#102838" fill-opacity=".62" d="M0 0h900v194H0z"/>
+  <path stroke="#8195A0" stroke-opacity=".22" stroke-width="18" d="M0 211h900M0 401h900M0 590h900"/>
+  <path stroke="#9EAFB7" stroke-opacity=".18" stroke-width="4" d="M0 218h900M0 408h900M0 597h900"/>
+  <path fill="#D8E5E8" fill-opacity=".48" d="M105 153h178l-30 12H135l-30-12Zm257 0h177l-30 12H392l-30-12Zm258 0h178l-30 12H650l-30-12Z"/>
+  <path fill="#E2EBED" fill-opacity=".2" d="M152 165h88v5h-88zm257 0h88v5h-88zm258 0h88v5h-88z"/>
+  <path fill="#183244" d="M70 220h86v475H70zM752 220h78v475h-78z"/>
+  <path fill="#6D8491" fill-opacity=".52" d="M70 220h86l-18 20H88v436H70zM752 220h78l-17 20h-42v436h-19z"/>
+  <path fill="#152E40" d="M224 264h205v126H224zM467 264h205v126H467zM224 451h205v126H224zM467 451h205v126H467z"/>
+  <path stroke="#A9BBC2" stroke-opacity=".24" stroke-width="3" d="M244 284h165v85H244zm243 0h165v85H487zm-243 187h165v85H244zm243 0h165v85H487z"/>
+  <path fill="#E7B254" fill-opacity=".75" d="M267 302h81v27h-81z"/>
+  <path fill="#EAF1F2" fill-opacity=".6" d="M283 309h49v4h-49zm0 9h35v3h-35z"/>
+  <path fill="#54C68A" fill-opacity=".7" d="M510 302h81v27h-81z"/>
+  <path fill="#EAF1F2" fill-opacity=".6" d="M526 309h49v4h-49zm0 9h35v3h-35z"/>
+  <path fill="#F0C46D" fill-opacity=".6" d="M0 695h900v505H0z"/>
+  <path fill="url(#floor)" d="M0 685h900v515H0z"/>
+  <path stroke="#E6C879" stroke-opacity=".5" stroke-width="7" d="m152 703-106 497m270-497 11 497m276-497 110 497m-3-497 252 497"/>
+  <path stroke="#C6D1D4" stroke-opacity=".2" stroke-width="3" d="M0 801h900M0 1015h900"/>
+  <g opacity=".78">
+    <path fill="url(#car)" d="m186 815 29-54c8-15 24-24 41-24h105c18 0 34 9 43 24l30 54 17 12v70H167v-70l19-12Z"/>
+    <path fill="#203C4D" d="m235 773 14-27c3-6 9-9 16-9h99c7 0 13 3 17 9l16 27H235Z"/>
+    <path stroke="#B6C6CB" stroke-opacity=".48" stroke-width="4" d="M233 777h174"/>
+    <path fill="#203343" d="M177 837h16v24h-16zm247 0h16v24h-16z"/>
+    <circle cx="221" cy="891" r="19" fill="#142A38"/><circle cx="221" cy="891" r="8" fill="#9AABB2"/>
+    <circle cx="399" cy="891" r="19" fill="#142A38"/><circle cx="399" cy="891" r="8" fill="#9AABB2"/>
+    <path fill="#F0DDA5" d="M179 825h26v11h-26zm242 0h26v11h-26z"/>
+  </g>
+  <g opacity=".54" transform="translate(485 854) scale(.68)">
+    <path fill="#6F8B99" d="m186 815 29-54c8-15 24-24 41-24h105c18 0 34 9 43 24l30 54 17 12v70H167v-70l19-12Z"/>
+    <path fill="#183444" d="m235 773 14-27c3-6 9-9 16-9h99c7 0 13 3 17 9l16 27H235Z"/>
+    <circle cx="221" cy="891" r="19" fill="#132A38"/><circle cx="399" cy="891" r="19" fill="#132A38"/>
+  </g>
+  <path fill="#DDE9EB" fill-opacity=".18" d="M0 699h900v12H0z"/>
+</svg>

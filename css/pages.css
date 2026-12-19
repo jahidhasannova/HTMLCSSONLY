@@ -1,0 +1,119 @@
+/* Pricing and support public pages */
+.page-intro {
+  text-align:center;
+  padding:75px 0 44px
+}
+.page-intro h1 {
+  margin:14px auto 12px
+}
+.page-intro p {
+  max-width:690px;
+  margin-inline:auto
+}
+.plans-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+  padding-bottom:90px
+}
+.plan-card {
+  border:1px solid var(--line);
+  border-radius:19px;
+  padding:30px 28px;
+  box-shadow:0 6px 22px rgba(16,37,58,.04);
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start
+}
+.plan-card__icon {
+  width:52px;
+  height:52px;
+  border-radius:15px;
+  display:grid;
+  place-items:center;
+  color:var(--green);
+  background:var(--green-soft);
+  margin-bottom:23px
+}
+.plan-card h2 {
+  font-size:21px;
+  color:var(--navy);
+  margin:0 0 12px
+}
+.plan-card__price {
+  font-size:34px;
+  font-weight:800;
+  letter-spacing:-1px;
+  color:var(--navy);
+  margin:0 0 10px
+}
+.plan-card__price small {
+  font-size:15px;
+  letter-spacing:0;
+  font-weight:550;
+  color:var(--muted)
+}
+.plan-card p {
+  color:var(--muted);
+  margin:0 0 26px;
+  min-height:50px
+}
+.plan-card .btn {
+  margin-top:auto;
+  width:100%
+}
+.support-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+  padding-bottom:90px
+}
+.support-card {
+  border:1px solid var(--line);
+  border-radius:19px;
+  padding:28px;
+  box-shadow:0 6px 22px rgba(16,37,58,.04)
+}
+.support-card__icon {
+  width:52px;
+  height:52px;
+  border-radius:15px;
+  background:var(--green-soft);
+  color:var(--green);
+  display:grid;
+  place-items:center;
+  margin-bottom:22px
+}
+.support-card h2 {
+  font-size:21px;
+  margin:0 0 7px;
+  color:var(--navy)
+}
+.support-card p {
+  margin:0 0 22px;
+  color:var(--muted);
+  min-height:26px
+}
+.support-card .btn {
+  width:100%
+}
+@media(max-width:900px) {
+  .plans-grid,.support-grid {
+    grid-template-columns:1fr 1fr
+  }
+.page-intro {
+    padding-top:58px
+  }
+}
+@media(max-width:600px) {
+  .page-intro {
+    padding:43px 0 30px
+  }
+.plans-grid,.support-grid {
+    grid-template-columns:1fr;
+    padding-bottom:55px
+  }
+.plan-card,.support-card {
+    padding:24px
+  }
+}

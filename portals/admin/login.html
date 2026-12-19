@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sign in to the ParkFlow Bangladesh admin portal">
+  <title>Sign in · ParkFlow Admin</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-page">
+  <div class="login-layout">
+    <!-- Brand story panel -->
+    <section class="login-story" aria-label="About ParkFlow">
+      <a class="login-story__brand" href="index.html"><span class="login-story__brand-mark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11"/><path d="M4 11h16l1 2v5H3v-5l1-2Z"/><path d="M6 18v2m12-2v2M6 14h.01M18 14h.01"/></svg></span><span>Park<span class="login-story__brand-flow">Flow</span></span></a>
+      <div class="login-story__copy">
+        <p class="login-story__eyebrow">SMART PARKING FOR SMARTER CITIES</p>
+        <h1 class="login-story__title">Parking shouldn't slow you down.</h1>
+        <p class="login-story__description">One platform connecting drivers, parking operators and city administrators.</p>
+      </div>
+      <footer class="login-story__footer">© 2025 ParkFlow Bangladesh</footer>
+    </section>
+    <!-- Sign in form -->
+    <main class="login-main">
+      <section class="login-card" aria-labelledby="login-title">
+        <h2 class="login-card__title" id="login-title">Welcome back</h2>
+        <p class="login-card__subtitle">Sign in to manage ParkFlow.</p>
+        <span class="login-card__role-label">SIGN IN AS</span>
+        <button class="login-role" type="button" disabled aria-pressed="true" data-action="select-role"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>Admin</button>
+        <form class="login-form" id="login-form" action="pages/overview.html" method="get">
+          <label class="field"><span class="field__label">Email address</span><input class="field__control" type="email" name="email" placeholder="demo@parkflow.bd" autocomplete="username" required></label>
+          <label class="field"><span class="field__label">Password</span><input class="field__control" type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required></label>
+          <div class="login-form__options">
+            <label class="remember-control"><input type="checkbox" name="remember_me"><span>Remember me</span></label>
+            <a class="login-form__forgot" href="#forgot-password" data-action="forgot-password">Forgot password?</a>
+          </div>
+          <a class="btn btn--primary btn--block login-form__submit" href="pages/overview.html" data-action="sign-in">Sign in as Admin <span aria-hidden="true">→</span></a>
+        </form>
+        <div class="login-demo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.2 1.8c-1 .9-1.8 1.2-1.8 2.7"/><path d="M12 17h.01"/></svg><span><strong>Demo access</strong>Use any email and password to preview the admin portal. Authentication will be connected later.</span></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
